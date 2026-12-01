@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ffe8d6"/>
+  <path d="M200 60 C 230 120 270 200 300 260 C 320 300 290 330 250 330 L150 330 C 110 330 80 300 100 260 C 130 200 170 120 200 60 Z" fill="#f4a582" stroke="#8c4a2f" stroke-width="6"/>
+  <g fill="#3d1a10"><ellipse cx="150" cy="300" rx="22" ry="14"/><ellipse cx="200" cy="306" rx="22" ry="14"/><ellipse cx="250" cy="300" rx="22" ry="14"/></g>
+  <circle cx="200" cy="306" r="36" fill="none" stroke="#e63946" stroke-width="6"/>
+  <path d="M245 360 L215 330" stroke="#e63946" stroke-width="6" stroke-linecap="round"/>
+  <text x="200" y="385" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="26" fill="#e63946">NEW?!</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "title": "The Lantern Keeper's Moth",
+  "voice": "Daniel",
+  "rate": 150,
+  "lines": [
+    { "text": "Long ago, at the edge of a quiet harbour, there lived an old lantern keeper.", "emotion": "calm" },
+    { "text": "Every night he climbed the crooked stairs, and lit the great lamp for the ships.", "emotion": "calm" },
+    { "text": "But one evening, something was waiting for him at the top.", "emotion": "curious", "accent": true },
+    { "text": "A moth. As large as his hand, with wings like folded maps.", "emotion": "surprise", "accent": true, "pause": 0.9 },
+    { "text": "It did not fly away. It simply watched the flame, and so did he.", "emotion": "tender" },
+    { "text": "Then the wind rose, and the old lamp began to flicker.", "emotion": "tense", "accent": true },
+    { "text": "The moth spread its wings, wide and silver, across the glass.", "emotion": "wonder", "accent": true, "pause": 1.0 },
+    { "text": "And the light, sheltered at last, burned steady all night long.", "emotion": "joy", "accent": true },
+    { "text": "So rest now. The harbour is safe, and the lamp is still burning.", "emotion": "sleepy", "pause": 1.2 }
+  ]
+}

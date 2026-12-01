@@ -1,0 +1,16 @@
+{
+ "name": "storyteller",
+ "reference": "director/narrator/voice/storyteller.wav",
+ "reference_text": "I keep the stories here, you see. Every one that was ever told at night.",
+ "description": "A wise old storyteller with a rich, resonant baritone that has grown soft with age. Measured and slow, with quiet charisma, letting important words linger, intimate and warm like a late-night radio host. Calm and even, gently paced.",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign take (welcome line 2, seed 1002) \u2192 Qwen/Qwen3-TTS-12Hz-1.7B-Base clone",
+ "chosen_by": "user, 2026-12-01: \"I like the second voice\" (the designed take of welcome line 2), replacing keeper",
+ "noise_db": -58,
+ "measured": {
+  "f0": 115.942,
+  "rate": 4.545,
+  "pauses_per_min": 12.146,
+  "f0_sd": 2.686
+ },
+ "previous": "keeper"
+}

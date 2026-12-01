@@ -1,0 +1,58 @@
+{
+  "showTitle": "CELESTIAL SHOPPING NETWORK",
+  "episodeTitle": "THE GRAVITY PANTS RETURN",
+  "tickerText": "GRAVITY PANTS STOCKS PLUMMET 400 PERCENT • LOCAL ENTITY LOSES FOURTH NOSTRIL • BUY NOW",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Are your pants constantly floating upward into the stratosphere? You need Gravity Hands!",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "propOverlay": "prop_gravity_hands"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "My ancestors refused to wear trousers and now they reside permanently in the sun.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1,
+      "propOverlay": "prop_planet"
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "That is 100 percent preventable with our patented invisible downward yanking force!",
+      "emotion": "angry",
+      "action": "point",
+      "cameraZoom": 1.2,
+      "propOverlay": "prop_stock_crash"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "I bought twelve boxes and now my floor has collapsed into the void.",
+      "emotion": "squint",
+      "action": "idle",
+      "cameraZoom": 1,
+      "propOverlay": "prop_mystery_box"
+    },
+    {
+      "beat": 0.3
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Void damage not covered by warranty! Order in the next four seconds!",
+      "emotion": "derpy",
+      "action": "wave",
+      "cameraZoom": 1.35
+    }
+  ]
+}

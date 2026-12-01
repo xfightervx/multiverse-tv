@@ -1,0 +1,65 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Balloon Market Crash",
+  "tickerText": "BALLOON MARKETS DIP • CRYPTO-SOUP LOSING VALUE • BUBBLE ECONOMY BURSTS IN APARTMENT 4B • LITHUANIAN HEDGE FUND LIQUIDATES MUD",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Forget gold bars. Today, liquidity is literally airy, heavy, and very sad.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "propOverlay": "ch9127631278_sad_balloon"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Chip, that is a rubber sack filled with helium and low self-esteem.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1.1
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Exactly! The deeper the sorrow on its face, the higher its fiscal yield.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "It’s backed by this blue cube. Very stable, very blue, very vibrate-y.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.3,
+      "propOverlay": "ch9127631278_blue_cube"
+    },
+    {
+      "beat": 1.2
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Watch closely. As the market sentiment drops, so does its value—",
+      "emotion": "wide",
+      "action": "shrug"
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Oh dear. It’s popping. Why is there paper confetti everywhere?",
+      "emotion": "squint",
+      "action": "idle"
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "The confetti says 'VOID'. Chip, I think you’re bankrupt.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "The Night Keeper's Welcome",
+  "lines": [
+    { "text": "Ah. There you are. Come in, sit down, the fire is still warm.", "emotion": "joy", "accent": true, "pause": 0.9 },
+    { "text": "I keep the stories here, you see. Every one that was ever told at night.", "emotion": "calm" },
+    { "text": "Some are very old. And some arrived only this morning, tucked under the door.", "emotion": "curious", "accent": true },
+    { "text": "Tonight, if you listen closely, one of them will choose you.", "emotion": "wonder", "accent": true, "pause": 1.0 },
+    { "text": "So close your eyes. Breathe slowly. Let us begin.", "emotion": "sleepy", "pause": 1.2 }
+  ]
+}

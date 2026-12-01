@@ -1,0 +1,44 @@
+{
+  "showTitle": "CHANNEL 55 NOON",
+  "episodeTitle": "THE CHEDDAR STING",
+  "tickerText": "JELLYFISH MARKET PLUMMETS 40 PERCENT • MOON CHEESE DECLARED HAZARDOUS • LOCAL ANCHOR SWEATING PROFUSELY",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Good evening. Emergency dairy services confirm the municipal jellyfish reserve has curdled into cheddar.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "We found seven bad gouda tentacles inside the town hall fountain!",
+      "emotion": "derpy",
+      "action": "shrug",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.4
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Officials advise citizens to wear crackers as body armor until the tide goes back to provolone.",
+      "emotion": "neutral",
+      "action": "present",
+      "cameraZoom": 1.2
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "And remember, if a stingray offers you Swiss, run.",
+      "emotion": "squint",
+      "action": "idle",
+      "cameraZoom": 1
+    }
+  ]
+}

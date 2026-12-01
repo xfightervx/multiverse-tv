@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#fff3b0"/>
+  <polygon points="90,140 250,110 320,160 160,195" fill="#ffb703" stroke="#5c3d00" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="90,140 160,195 160,350 90,300" fill="#fb8500" stroke="#5c3d00" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="160,195 320,160 320,310 160,350" fill="#ffd166" stroke="#5c3d00" stroke-width="5" stroke-linejoin="round"/>
+  <text x="240" y="285" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="110" fill="#d62828" transform="skewY(-12)">?</text>
+  <g transform="translate(300 70) rotate(14)"><rect x="-80" y="-24" width="160" height="48" rx="8" fill="#d62828"/><text y="9" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="20" fill="#fff">AS SEEN ON TV</text></g>
+</svg>

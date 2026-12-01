@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clip Player</title>
+    <style>
+      :root { color-scheme: dark; }
+      html, body { margin: 0; height: 100%; background: #000; color: #d8e6cf; font: 14px ui-monospace, Menlo, monospace; }
+      body { display: flex; flex-direction: column; }
+      .bar { display: flex; gap: 10px; align-items: center; padding: 8px 12px; background: #111; flex-wrap: wrap; }
+      .bar select, .bar button { background: #222; color: inherit; border: 1px solid #333; border-radius: 6px; padding: 5px 10px; font: inherit; }
+      .bar .info { color: #7d8f74; }
+      .wrap { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; position: relative; }
+      #stage { width: 100%; height: 100%; max-width: calc((100vh - 50px) * 16 / 9); aspect-ratio: 16 / 9; display: block; }
+      #start {
+        position: absolute; inset: 0; margin: auto; width: 220px; height: 64px; font: bold 20px ui-monospace, monospace;
+        background: #7dff6a; color: #000; border: 0; border-radius: 12px; cursor: pointer;
+      }
+      #start[hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <select id="clips"></select>
+      <button id="replay">↻ Replay</button>
+      <span class="info" id="info"></span>
+    </div>
+    <div class="wrap">
+      <svg id="stage" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet"></svg>
+      <button id="start">▶ PLAY CLIP</button>
+    </div>
+    <script type="module" src="/src/player/main.ts"></script>
+  </body>
+</html>

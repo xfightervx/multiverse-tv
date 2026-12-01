@@ -1,0 +1,51 @@
+{
+  "showTitle": "UP LATE WITH CHIP MEGADEAL",
+  "episodeTitle": "The Toilet-Golf Championship",
+  "tickerText": "WATER PRESSURE DROPS IN SECTOR 4 • PLUMBING LEAGUE STANDINGS UPDATED • LOCAL DRAINAGE PIPE REPORTS A HOLE IN ONE",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Welcome to the show. Mort, your new sport, Toilet-Golf, is taking the nation by storm.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "Yes, I finally fitted a standard pipe wrench onto a nine-iron. It plays perfectly.",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "prop_gravity_hands",
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "I hear the penalty for hitting a septic tank is six strokes, correct?",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.25,
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "Exactly. Though last week, the U-bend claimed seventeen of my best Titleists.",
+      "emotion": "derpy",
+      "action": "shrug",
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Stunning. I prefer fishing for balls in the sewer. It keeps the core tight.",
+      "emotion": "wide",
+      "action": "idle",
+      "cameraZoom": 1.05
+    }
+  ]
+}

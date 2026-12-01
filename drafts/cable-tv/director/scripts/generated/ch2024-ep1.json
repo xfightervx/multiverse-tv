@@ -1,0 +1,59 @@
+{
+  "showTitle": "CHANNEL ZERO NIGHTLY",
+  "episodeTitle": "THE HAUNTED SILVERWARE SHORTAGE",
+  "tickerText": "LOCAL GHOST REFUSES TO RETURN SOUP SPOON • METAVERSE SILVERWARE CRASHES 400 PERCENT",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Good evening. Tonight, local specters have unionized and stolen every single spoon in Sector 4.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "The phantom silverware is multiplying in the walls! We are drowning in soup iron!",
+      "emotion": "angry",
+      "action": "shrug",
+      "cameraZoom": 1.2,
+      "propOverlay": "prop_mystery_box",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Analysts confirm eating cereal is now a felony punishable by haunting.",
+      "emotion": "neutral",
+      "action": "present",
+      "cameraZoom": 1,
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "They demand 4,000 ghost nickels as ransom for my soup ladle!",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Drink your soup with a fork like a patriot. Back to you.",
+      "emotion": "derpy",
+      "action": "idle",
+      "cameraZoom": 1
+    }
+  ]
+}

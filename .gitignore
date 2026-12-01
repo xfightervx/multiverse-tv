@@ -1,0 +1,38 @@
+# dependencies / environments
+node_modules/
+.venv/
+.venv-tts/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# build output
+dist/
+
+# caches: downloaded source media (NASA, Wikimedia Commons, LibriVox), captures, renders, TTS takes, models,
+# and measuring-only reference images (.cache/refs is third-party art: never commit it)
+.cache/
+
+# big or derived data: the trained models ship as a GitHub release asset (install.sh fetches them)
+data/models/
+data/pretrain/
+data/theatrical/
+
+# rendered output and review renders (regenerate with the scripts); the user's notes file is kept
+director/videos/
+director/reviews/*
+!director/reviews/keyart/
+director/reviews/keyart/*
+!director/reviews/keyart/notes.json
+
+# archived first idea: keep code and specs, not its rendered clips
+drafts/cable-tv/public/clips/
+
+# speech samples for the lip-sync check: unclear licensing, not redistributed (bring your own WAVs)
+public/samples/
+
+# local tool state
+.claude/settings.local.json
+.DS_Store

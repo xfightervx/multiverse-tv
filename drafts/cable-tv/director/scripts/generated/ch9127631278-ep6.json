@@ -1,0 +1,56 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Emotional Hydration",
+  "tickerText": "DOW JONES DROPS INTO NEGATIVE INFINITY • CLOUD REPAIR SERVICES SEE RECORD LOSSES • DO NOT OPEN THE ENVELOPE",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Tired of carrying your grief alone? Introducing the Sad Balloon, the world's only empathic listener.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "propOverlay": "ch9127631278_sad_balloon"
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "The market crashed 400 points this morning and millions of fish have simultaneously forgotten how to swim.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "See that? It sighed. It feels your pain, Gloria. For just three envelopes of static, it’s yours.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "propOverlay": "ch9127631278_mystery_envelope"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "My father used to sigh like that before the great subtraction. It’s comforting, in a terrible way.",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.3
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Buy now and we’ll include a pin. For when you finally want to terminate your support system.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.35
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "The Lunch Mitt",
+  "tickerText": "HAM SANDWICH PRICES SOAR TO SEVEN FIGURES • GLOVES BECOMING MANDATORY AT LUNCH • STOP EATING WITH PLATES, START EATING WITH HANDS",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Gloria, look at this. The sandwich is already in the glove. No more hands.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "propOverlay": "ch9127631278_sandwich_glove",
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "I see. It is just… attached directly to the palm. Efficiency is paramount.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1,
+      "pauseAfter": 0.8
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Take a bite. Do not worry about the thumb area. That is just mayo-glaze.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.2,
+      "pauseAfter": 0.3
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Very well. It tastes like nylon and processed ham. Delightful.",
+      "emotion": "squint",
+      "action": "idle",
+      "cameraZoom": 1.15,
+      "propOverlay": "ch9127631278_sandwich_glove"
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Oh. I seem to have grown another one on my left hand.",
+      "emotion": "derpy",
+      "action": "shrug",
+      "cameraZoom": 1.05,
+      "propOverlay": "ch9127631278_sandwich_glove"
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Double the lunch. Double the value. Keep eating until you reach mittens.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.3
+    }
+  ]
+}

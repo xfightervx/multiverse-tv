@@ -1,0 +1,164 @@
+{
+  "channel": 9127631278,
+  "props": [
+    {
+      "id": "ch9127631278_blue_cube",
+      "file": "/assets/props/ch9127631278/blue_cube.svg",
+      "description": "A vibrating, perfectly matte blue cube.",
+      "fallback": false
+    },
+    {
+      "id": "ch9127631278_sandwich_glove",
+      "file": "/assets/props/ch9127631278/sandwich_glove.svg",
+      "description": "A yellow mitten with a ham sandwich glued to the palm.",
+      "fallback": false
+    },
+    {
+      "id": "ch9127631278_sad_balloon",
+      "file": "/assets/props/ch9127631278/sad_balloon.svg",
+      "description": "A balloon with a drooping, sorrowful face drawn in permanent marker.",
+      "fallback": false
+    },
+    {
+      "id": "ch9127631278_infinite_spoon",
+      "file": "/assets/props/ch9127631278/infinite_spoon.svg",
+      "description": "A spoon with the handle looping back into the bowl.",
+      "fallback": false
+    },
+    {
+      "id": "ch9127631278_alarm_clock_soup",
+      "file": "/assets/props/ch9127631278/alarm_clock_soup.svg",
+      "description": "An analog alarm clock submerged in a bowl of alphabet soup.",
+      "fallback": false
+    },
+    {
+      "id": "ch9127631278_mystery_envelope",
+      "file": "/assets/props/ch9127631278/mystery_envelope.svg",
+      "description": "A glowing, sealed envelope that occasionally shrieks.",
+      "fallback": false
+    }
+  ],
+  "built": {
+    "1": "ch9127631278-ep1",
+    "2": "ch9127631278-ep2",
+    "3": "ch9127631278-ep3",
+    "4": "ch9127631278-ep4",
+    "5": "ch9127631278-ep5",
+    "6": "ch9127631278-ep6",
+    "7": "ch9127631278-ep7",
+    "8": "ch9127631278-ep8",
+    "9": "ch9127631278-ep9",
+    "10": "ch9127631278-ep10"
+  },
+  "bible": {
+    "showTitle": "TOTAL ASSET LIQUIDATION",
+    "premise": "An aggressively high-energy salesman attempts to sell impossible, conceptual, or absurd objects to a perpetually bored news anchor.",
+    "recurringGags": [
+      "Chip Megadeal consistently forgets that the product doesn't actually exist in the physical plane.",
+      "Gloria tries to pivot every segment to a serious news report about invisible clouds.",
+      "The 'Order Now' hotline number constantly changes into impossible symbols or equations."
+    ],
+    "props": [
+      {
+        "key": "blue_cube",
+        "description": "A vibrating, perfectly matte blue cube."
+      },
+      {
+        "key": "sandwich_glove",
+        "description": "A yellow mitten with a ham sandwich glued to the palm."
+      },
+      {
+        "key": "sad_balloon",
+        "description": "A balloon with a drooping, sorrowful face drawn in permanent marker."
+      },
+      {
+        "key": "infinite_spoon",
+        "description": "A spoon with the handle looping back into the bowl."
+      },
+      {
+        "key": "alarm_clock_soup",
+        "description": "An analog alarm clock submerged in a bowl of alphabet soup."
+      },
+      {
+        "key": "mystery_envelope",
+        "description": "A glowing, sealed envelope that occasionally shrieks."
+      }
+    ],
+    "episodes": [
+      {
+        "title": "The Cubist Kitchen",
+        "logline": "Chip sells the Blue Cube for gourmet chopping; Gloria chops it and it dissolves into pure static noise.",
+        "props": [
+          "blue_cube"
+        ]
+      },
+      {
+        "title": "The Lunch Mitt",
+        "logline": "Chip presents the Sandwich Glove as the ultimate snackable wearable; Gloria takes a bite and grows an identical glove on her other hand.",
+        "props": [
+          "sandwich_glove"
+        ]
+      },
+      {
+        "title": "Time for Chowder",
+        "logline": "Chip promotes the Alarm Clock Soup for waking up your taste buds; it starts ringing at 4 AM every single time a viewer mentions it in chat.",
+        "props": [
+          "alarm_clock_soup"
+        ]
+      },
+      {
+        "title": "The Spoon Paradox",
+        "logline": "Chip sells the Infinite Spoon for endless soup consumption; Gloria eats an infinite amount of soup until the studio floor floods with broth.",
+        "props": [
+          "infinite_spoon"
+        ]
+      },
+      {
+        "title": "Delivery from Nowhere",
+        "logline": "Chip opens the Mystery Envelope to reveal it contains a map to the next segment's product; it turns out to be a map of the current studio.",
+        "props": [
+          "mystery_envelope"
+        ]
+      },
+      {
+        "title": "Emotional Hydration",
+        "logline": "Chip tries to sell the Sad Balloon as an empathic listener; the balloon sighs loudly whenever Gloria mentions the news.",
+        "props": [
+          "sad_balloon",
+          "mystery_envelope"
+        ]
+      },
+      {
+        "title": "Sandwich Crisis",
+        "logline": "Chip is out of stock of gloves, so he suggests eating the soup with the blue cube; the cube and soup fuse into a sentient rock.",
+        "props": [
+          "sandwich_glove",
+          "alarm_clock_soup"
+        ]
+      },
+      {
+        "title": "The Infinite Spoon Recall",
+        "logline": "A mandatory recall is announced for the infinite spoon because it is stealing time; Chip denies it, even as his watch ticks backward.",
+        "props": [
+          "infinite_spoon"
+        ]
+      },
+      {
+        "title": "Balloon Market Crash",
+        "logline": "Chip attempts to pivot to trading sad balloons as a currency; the balloon pops and releases a swarm of paper confetti reading 'VOID'.",
+        "props": [
+          "sad_balloon",
+          "blue_cube"
+        ]
+      },
+      {
+        "title": "Total Liquidation Finale",
+        "logline": "Chip tries to sell the entire show itself for zero dollars; Gloria agrees, and the studio immediately dematerializes into a loading screen.",
+        "props": [
+          "blue_cube",
+          "mystery_envelope"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "showTitle": "CABLE VOID",
+  "episodeTitle": "THE LUNAR ICEBOX CRISIS",
+  "tickerText": "MOON TEMPERATRES DROP TO NEGATIVE FOUR KELVIN • FRIDGES REPORTED MISSING IN SECTOR SEVEN • STOCK IN FROZEN PEAS SOARS",
+  "timeline": [
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Good evening. Tonight, NASA confirms the moon has officially detached from its orbit to raid suburban kitchen refrigerators.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "That is right, Gloria. I am live outside a crater where forty GE side-by-sides are currently orbiting the Sea of Tranquility.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "propOverlay": "prop_planet"
+    },
+    {
+      "beat": 0.4
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Chip, are residents expected to get their leftover lasagna back?",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Only if they pack a space suit and exact change for the ice maker.",
+      "emotion": "derpy",
+      "action": "present",
+      "cameraZoom": 1.2
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Terrible news for anyone storing yogurt. Stay inside.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1
+    }
+  ]
+}

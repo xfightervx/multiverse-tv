@@ -1,0 +1,10 @@
+# Narrator voice (scripts/voice): Qwen3-TTS voice design/clone + faster-whisper take check. Python 3.12, venv at .venv-tts/
+# Large download (PyTorch + model weights fetched from Hugging Face on first run). Optional: ./install.sh --with-tts
+qwen-tts==0.1.1
+torch==2.15.0
+torchaudio==2.11.1
+transformers==4.57.3
+accelerate==1.12.0
+faster-whisper==1.2.1
+soundfile==0.14.0
+numpy>=2.0,<3

@@ -1,0 +1,25 @@
+{
+  "name": "The Night Keeper",
+  "style": "rig",
+  "powers": false,
+  "shoes": "boots",
+  "palette": { "skin": "#e8c4a0", "outfit": "#5d7299", "accent": "#6a8fb0", "hair": "#cfc8bc" },
+  "head": { "shape": "oval", "w": 1.05, "h": 1.0 },
+  "eyes": { "count": 2, "size": 1.0, "spacing": 1.0, "pupil": "dot" },
+  "brows": true,
+  "nose": "long",
+  "ears": "round",
+  "hair": "none",
+  "mouth": "toon_line",
+  "body": { "shape": "pear", "w": 1.0, "h": 1.0 },
+  "limbs": { "arm": 1.0, "leg": 1.0, "thick": 1.0 },
+  "legs": "legs",
+  "aura": "none",
+  "accessory": "none",
+  "rig": {
+    "build": "average",
+    "palette": { "skin": "#e8c4a0", "hair": "#cfc8bc", "top": "#5d7299", "trim": "#3f5070", "bottom": "#5a4a3e", "shoes": "#7a3434", "iris": "#4f6f8f", "accent": "#c9a26b" },
+    "head": { "cranium": "egg", "jaw": "soft", "nose": "bulb", "ears": "normal", "hair": "tufts", "facial": "beard", "bags": true, "brows": "thick", "eyes": { "count": 2, "size": 0.95 } },
+    "outfit": { "top": "sweater", "bottom": "pants", "hat": "none" }
+  }
+}

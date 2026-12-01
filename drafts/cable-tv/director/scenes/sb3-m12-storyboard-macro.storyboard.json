@@ -1,0 +1,60 @@
+{
+  "title": "Donut Dynamics",
+  "logline": "Pip repeatedly fails to steal a cosmic donut from Lux until he creates a zero-gravity situation, only to lose the snack in the final beat.",
+  "hero": "pip",
+  "rival": "lux",
+  "prop": "cosmic_donut",
+  "want": "That donut is literally my only breakfast.",
+  "opening": {
+    "hero": "sneak_in",
+    "rival": "back_turned"
+  },
+  "attempts": [
+    {
+      "plan": "sneak_grab",
+      "counter": "teleport_grab",
+      "reaction": "shrug"
+    },
+    {
+      "plan": "distract_point",
+      "counter": "zap_hero",
+      "reaction": "recoil"
+    },
+    {
+      "plan": "press_console",
+      "counter": "press_console",
+      "reaction": "spin",
+      "effect": "gravity_off"
+    }
+  ],
+  "tussle": {
+    "winner": "hero",
+    "loserReaction": "shock"
+  },
+  "button": {
+    "who": "rival",
+    "beat": "prize_snatched"
+  },
+  "lines": {
+    "want": "Hands off the pulsating snack, Lux.",
+    "attempts": [
+      {
+        "plan": "Just taking this little donut.",
+        "counter": "Teleportation makes thievery quite boring.",
+        "reaction": "Fine, I was full anyway."
+      },
+      {
+        "plan": "Hey! What is that thing outside?",
+        "counter": "Lying is not your talent.",
+        "reaction": "Ow! My sensitive ribs!"
+      },
+      {
+        "plan": "Zero gravity solves everything!",
+        "counter": "Gravity back on. Very tiresome.",
+        "reaction": "Everything is spinning so fast!"
+      }
+    ],
+    "tussle": "I finally possess the donut!",
+    "button": "Actually, I believe this is mine."
+  }
+}

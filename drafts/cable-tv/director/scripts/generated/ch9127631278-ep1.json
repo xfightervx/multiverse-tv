@@ -1,0 +1,64 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "The Cubist Kitchen",
+  "tickerText": "MARKET FLUCTUATIONS CAUSE LOCAL DOGS TO BARK IN REVERSE • GRAVITY SALE ENDS ON TUESDAY • STOCK UP ON COMPRESSED AIR NOW",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Sick of round tomatoes? Slice through reality itself with our gourmet Blue Cube!",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "propOverlay": "ch9127631278_blue_cube",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Does it work on artisanal hard cheeses?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1.05
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "It doesn't just slice cheese, Gloria. It redefines structural integrity!",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.2
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Watch this.",
+      "emotion": "squint",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Oh, dear. It seems to have dissolved into pure television static.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1.05
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "That means the seasoning is fresh.",
+      "emotion": "wide",
+      "action": "idle",
+      "cameraZoom": 1.3
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Motion capture + data pipeline (scripts/mocap, scripts/data_pipeline). Python 3.9–3.12, venv at .venv/
+mediapipe==1.2.3
+numpy>=2.0,<3

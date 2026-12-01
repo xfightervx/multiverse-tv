@@ -1,0 +1,53 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Total Liquidation Finale",
+  "tickerText": "STOCKS REACH ABSOLUTE ZERO • AIR QUALITY DECLARED A MYTH • THE BLUE CUBE IS CURRENTLY HUMMING AT C-SHARP",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Folks, today we are liquidating everything. The cameras, the lights, the very air you're breathing.",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "ch9127631278_blue_cube",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 1.2
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "I am selling this entire show for exactly zero dollars. Who wants in on this bankruptcy?",
+      "emotion": "neutral",
+      "action": "shrug",
+      "propOverlay": "ch9127631278_mystery_envelope",
+      "pauseAfter": 0.8
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "I accept. The contract is finalized in my mind. Ownership has transferred to the void.",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.25,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.4
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Fantastic. The pixels are already beginning to disconnect from reality. Good luck with the nothingness.",
+      "emotion": "wide",
+      "action": "wave",
+      "cameraZoom": 1.35
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Processing. Please wait while the studio reboots into a higher state of non-existence.",
+      "emotion": "neutral",
+      "action": "idle"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "showTitle": "NEIGHBORHOOD WATCH 9001",
+  "episodeTitle": "THE GRASS THAT WOULD NOT FLUSH",
+  "tickerText": "LOCAL LAWN MOWER ACCIDENTALLY DRAINS MUNICIPAL WATER SUPPLY • PLUMBERS WARN AGAINST MOWING DRAINS",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Good evening. Tonight, thousands of suburban homeowners are reporting that their front lawns are trying to flush themselves down the toilet.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_1",
+      "dialogue": "That is correct, Dale. My own Kentucky bluegrass has successfully sucked three garden hoses into the sewer main and is demanding a breath mint.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1,
+      "propOverlay": "prop_gravity_hands",
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "City officials advise residents to feed their sod compressed air until it forgets how to use a plunger.",
+      "emotion": "angry",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "gloria_1",
+      "dialogue": "Or just sell the house to a bolder of moss.",
+      "emotion": "derpy",
+      "action": "idle",
+      "cameraZoom": 1
+    }
+  ]
+}

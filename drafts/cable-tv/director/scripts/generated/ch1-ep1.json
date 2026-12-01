@@ -1,0 +1,53 @@
+{
+  "showTitle": "CABLE VOID",
+  "episodeTitle": "SUN FOR SALE",
+  "tickerText": "LOCAL SUN DECLARED BANKRUPT • WEATHER CANCELLED UNTIL FURTHER NOTICE • BUY YOUR VITAMIN D IN BULK",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Good evening. The sun has officially been repossessed due to unpaid municipal solar taxes.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "dale_1",
+      "dialogue": "That is correct, Chip. I am currently standing outside in absolute darkness wearing forty sweaters.",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1.15,
+      "propOverlay": "prop_planet",
+      "pauseAfter": 0.3
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Dale, can you see anything at all?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1,
+      "pauseAfter": 0.2
+    },
+    {
+      "actorId": "dale_1",
+      "dialogue": "I just bumped into a stray refrigerator and my teeth are falling out from the cold.",
+      "emotion": "angry",
+      "action": "wave",
+      "cameraZoom": 1.25,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Brilliant. Stay tuned for our next segment: eating gravel to stay warm.",
+      "emotion": "derpy",
+      "action": "present",
+      "cameraZoom": 1
+    }
+  ]
+}

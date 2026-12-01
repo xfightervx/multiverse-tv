@@ -1,0 +1,53 @@
+{
+  "showTitle": "LATE NIGHT VOID",
+  "episodeTitle": "THE YESTERDAY REFUND",
+  "tickerText": "TIME IS NON-REFUNDABLE AFTER 4 PM • LOCAL MAN LOSES TUESDAY IN TRANSIT",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Welcome back. My next guest invented a way to return defective yesterday items for store credit.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "I tried to return a disappointing Tuesday and the customer service desk gave me forty-seven pigeons.",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "That is actually twelve more pigeons than the receipt promised.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1.05,
+      "pauseAfter": 0.4
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "They also validated my parking in the fourteenth century.",
+      "emotion": "wide",
+      "action": "idle",
+      "cameraZoom": 1.2,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Classic customer service.",
+      "emotion": "derpy",
+      "action": "shrug",
+      "cameraZoom": 1,
+      "pauseAfter": 0
+    }
+  ]
+}

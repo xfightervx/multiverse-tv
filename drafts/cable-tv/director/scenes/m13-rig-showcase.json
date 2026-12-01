@@ -1,0 +1,332 @@
+{
+  "base": "scene-snack_heist",
+  "id": "scene-cube_custody-rig",
+  "title": "Cube Custody",
+  "logline": "Pip tiptoes in to steal Captain Brask's glowing snack cube. Brask zaps him flat, kills the gravity, takes a cube to the face, wins it back anyway, and pulls the airlock lever on his way out of the argument.",
+  "method": "m13 handwritten: Cube Custody on the bone rig (IK feet, acting layer, ~100-part characters)",
+  "style": "rig",
+  "targetSeconds": 27,
+  "set": {
+    "wall": "#2b3a55",
+    "trim": "#1b2438",
+    "light": "#ffd166",
+    "view": "planet",
+    "seed": 4242
+  },
+  "actors": [
+    {
+      "id": "pip",
+      "design": {
+        "name": "Pip Wobblesock",
+        "powers": false,
+        "shoes": "clown",
+        "palette": {
+          "skin": "#ffd6a5",
+          "outfit": "#ff006e",
+          "accent": "#3a86ff",
+          "hair": "#f15bb5"
+        },
+        "head": {
+          "shape": "round",
+          "w": 1.15,
+          "h": 1.05
+        },
+        "eyes": {
+          "count": 2,
+          "size": 1.25,
+          "spacing": 1.05,
+          "pupil": "dot"
+        },
+        "brows": true,
+        "nose": "button",
+        "ears": "round",
+        "hair": "curly",
+        "mouth": "toon_line",
+        "body": {
+          "shape": "pear",
+          "w": 0.9,
+          "h": 0.85
+        },
+        "limbs": {
+          "arm": 1.05,
+          "leg": 0.9,
+          "thick": 1.0
+        },
+        "legs": "legs",
+        "aura": "none",
+        "accessory": "none",
+        "rig": {
+          "build": "lanky",
+          "palette": {
+            "skin": "#f0c8a0",
+            "hair": "#3a2a20",
+            "top": "#6b8f71",
+            "trim": "#4a6650",
+            "bottom": "#3b4a66",
+            "shoes": "#2a2a2e",
+            "iris": "#4a90c2"
+          },
+          "head": {
+            "cranium": "long",
+            "jaw": "pointed",
+            "nose": "long",
+            "ears": "normal",
+            "hair": "mop",
+            "facial": "stubble",
+            "bags": true,
+            "brows": "thick",
+            "eyes": {
+              "count": 2,
+              "size": 1.0
+            }
+          },
+          "outfit": {
+            "top": "sweater",
+            "bottom": "pants",
+            "hat": "none"
+          }
+        }
+      }
+    },
+    {
+      "id": "brask",
+      "design": {
+        "name": "Captain Brask",
+        "powers": true,
+        "shoes": "boots",
+        "palette": {
+          "skin": "#9ee493",
+          "outfit": "#22223b",
+          "accent": "#ffd60a",
+          "hair": "#4a4e69"
+        },
+        "head": {
+          "shape": "square",
+          "w": 1.1,
+          "h": 0.95
+        },
+        "eyes": {
+          "count": 2,
+          "size": 1.0,
+          "spacing": 1.0,
+          "pupil": "dot"
+        },
+        "brows": true,
+        "nose": "long",
+        "ears": "pointy",
+        "hair": "none",
+        "mouth": "toon_line",
+        "body": {
+          "shape": "torso",
+          "w": 1.15,
+          "h": 1.05
+        },
+        "limbs": {
+          "arm": 1.0,
+          "leg": 1.1,
+          "thick": 1.1
+        },
+        "legs": "legs",
+        "aura": "none",
+        "accessory": "tophat",
+        "rig": {
+          "build": "stout",
+          "palette": {
+            "skin": "#a8c97f",
+            "hair": "#2d2d2d",
+            "top": "#2f3b52",
+            "trim": "#c9a227",
+            "bottom": "#2a2f3a",
+            "shoes": "#4a3426",
+            "iris": "#d9a400"
+          },
+          "head": {
+            "cranium": "square",
+            "jaw": "square",
+            "nose": "hook",
+            "ears": "pointy",
+            "hair": "bald",
+            "facial": "mustache",
+            "bags": true,
+            "brows": "thick",
+            "eyes": {
+              "count": 2,
+              "size": 0.9
+            }
+          },
+          "outfit": {
+            "top": "jacket",
+            "bottom": "pants",
+            "hat": "tophat"
+          }
+        }
+      }
+    }
+  ],
+  "beats": [
+    {
+      "t": 0.0,
+      "actor": "pip",
+      "do": "enter",
+      "from": "left",
+      "target": "left"
+    },
+    {
+      "t": 0.4,
+      "actor": "brask",
+      "do": "emote",
+      "emotion": "squint"
+    },
+    {
+      "t": 1.6,
+      "actor": "pip",
+      "do": "sneak",
+      "target": "snack_cube"
+    },
+    {
+      "t": 2.0,
+      "actor": "brask",
+      "do": "walk",
+      "target": "door"
+    },
+    {
+      "t": 4.5,
+      "actor": "pip",
+      "do": "pickup",
+      "target": "snack_cube"
+    },
+    {
+      "t": 5.1,
+      "actor": "pip",
+      "do": "react",
+      "reaction": "cheer"
+    },
+    {
+      "t": 5.6,
+      "actor": "brask",
+      "do": "react",
+      "reaction": "shock"
+    },
+    {
+      "t": 6.4,
+      "actor": "brask",
+      "do": "emote",
+      "emotion": "angry"
+    },
+    {
+      "t": 6.8,
+      "actor": "brask",
+      "do": "zap",
+      "target": "pip"
+    },
+    {
+      "t": 8.0,
+      "actor": "pip",
+      "do": "react",
+      "reaction": "faint"
+    },
+    {
+      "t": 9.2,
+      "actor": "brask",
+      "do": "walk",
+      "target": "console2"
+    },
+    {
+      "t": 10.2,
+      "actor": "brask",
+      "do": "point",
+      "target": "pip"
+    },
+    {
+      "t": 11.0,
+      "actor": "pip",
+      "do": "pickup",
+      "target": "snack_cube"
+    },
+    {
+      "t": 12.2,
+      "actor": "pip",
+      "do": "run",
+      "target": "door"
+    },
+    {
+      "t": 12.6,
+      "actor": "brask",
+      "do": "jump"
+    },
+    {
+      "t": 13.4,
+      "actor": "brask",
+      "do": "press",
+      "target": "control_dial",
+      "effect": "gravity_off"
+    },
+    {
+      "t": 14.8,
+      "actor": "pip",
+      "do": "react",
+      "reaction": "cower"
+    },
+    {
+      "t": 16.0,
+      "actor": "pip",
+      "do": "throw",
+      "target": "brask"
+    },
+    {
+      "t": 17.2,
+      "actor": "brask",
+      "do": "react",
+      "reaction": "spin"
+    },
+    {
+      "t": 18.8,
+      "actor": "pip",
+      "do": "react",
+      "reaction": "shrug"
+    },
+    {
+      "t": 19.8,
+      "actor": "brask",
+      "do": "teleport",
+      "target": "snack_cube"
+    },
+    {
+      "t": 20.8,
+      "actor": "brask",
+      "do": "pickup",
+      "target": "snack_cube"
+    },
+    {
+      "t": 21.0,
+      "do": "camera",
+      "shot": "zoom_in",
+      "target": "brask"
+    },
+    {
+      "t": 21.7,
+      "actor": "brask",
+      "do": "react",
+      "reaction": "cheer"
+    },
+    {
+      "t": 22.4,
+      "actor": "pip",
+      "do": "react",
+      "reaction": "shock"
+    },
+    {
+      "t": 23.2,
+      "actor": "brask",
+      "do": "press",
+      "target": "suction_arm",
+      "effect": "door_open"
+    },
+    {
+      "t": 25.0,
+      "actor": "brask",
+      "do": "react",
+      "reaction": "shrug"
+    }
+  ]
+}

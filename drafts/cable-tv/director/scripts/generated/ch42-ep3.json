@@ -1,0 +1,53 @@
+{
+  "showTitle": "CELESTIAL SHOPPING NETWORK",
+  "episodeTitle": "THE DRAIN OF ETERNITY",
+  "tickerText": "DIMENSIONAL LAUNDRY TIPS • THE SINK IS SCREAMING AGAIN • PLANET ORBIT STATUS: SHAKY",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Are your pants still clogging the interdimensional drain? You need the Singularity Suction!",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "propOverlay": "prop_mystery_box"
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "I flushed a sock once. It returned four days later as a sentient nebula.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Exactly! My neighbors say my pipes are now technically a gateway to a humid dimension.",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.15
+    },
+    {
+      "beat": 0.4
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "My bathtub currently contains seven ghosts and three inches of tepid laundry water.",
+      "emotion": "derpy",
+      "action": "wave",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.3
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Buy three! It comes with a free drain snake that whispers your darkest childhood secrets.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.35
+    }
+  ]
+}

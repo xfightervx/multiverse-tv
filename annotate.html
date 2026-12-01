@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Narrator Notes</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #111317; --panel: #191c22; --line: #2a2f38; --text: #e6e2da; --dim: #8d939e;
+        --open: #ffb547; --major: #ff5d5d; --done: #5fd38a; --wont: #7a808a; --sel: #7cc4ff;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; }
+      body { display: grid; grid-template-columns: 1fr 380px; grid-template-rows: auto 1fr; height: 100vh; }
+      header { grid-column: 1 / 3; display: flex; gap: 10px; align-items: center; padding: 8px 12px; background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+      header h1 { font-size: 14px; margin: 0 8px 0 0; }
+      header label { color: var(--dim); display: flex; gap: 6px; align-items: center; }
+      select, button, textarea, input { background: #22262e; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; font: inherit; }
+      button { cursor: pointer; }
+      button:hover { border-color: var(--sel); }
+      .hint { color: var(--dim); margin-left: auto; }
+      .save { color: var(--dim); min-width: 70px; text-align: right; }
+      #viewport { overflow: auto; position: relative; background: #0b0c0f; }
+      #canvas { position: relative; transform-origin: 0 0; cursor: crosshair; }
+      #canvas svg { display: block; }
+      .pin { position: absolute; transform: translate(-50%, -100%); pointer-events: auto; cursor: pointer; }
+      .pin b { display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px 11px 11px 2px; background: var(--open); color: #1a1205; font: 700 12px ui-sans-serif, system-ui; box-shadow: 0 1px 4px #0008; }
+      .pin.major b { background: var(--major); color: #fff; }
+      .pin.done b { background: var(--done); color: #072; }
+      .pin.wontfix b { background: var(--wont); color: #111; }
+      .pin.sel b { outline: 2px solid var(--sel); outline-offset: 2px; }
+      .box { position: absolute; border: 2px dashed var(--open); background: #ffb54714; pointer-events: none; }
+      .box.major { border-color: var(--major); background: #ff5d5d14; }
+      .box.done { border-color: var(--done); background: #5fd38a10; }
+      .box.sel { border-style: solid; }
+      aside { overflow: auto; background: var(--panel); border-left: 1px solid var(--line); padding: 10px; }
+      aside .filters { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+      .note { border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin-bottom: 8px; background: #1e2128; }
+      .note.sel { border-color: var(--sel); }
+      .note .row { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+      .note .num { font-weight: 700; min-width: 26px; }
+      .note .where { color: var(--dim); font-size: 11px; margin-left: auto; }
+      .note textarea { width: 100%; min-height: 54px; resize: vertical; }
+      .reply { margin-top: 6px; padding: 6px 8px; border-left: 3px solid var(--done); background: #5fd38a12; border-radius: 4px; white-space: pre-wrap; }
+      .reply a { color: var(--sel); }
+      .tag { font-size: 11px; padding: 1px 6px; border-radius: 9px; background: #2a2f38; color: var(--dim); }
+      .tag.open { color: var(--open); } .tag.done { color: var(--done); } .tag.wontfix { color: var(--wont); }
+      .empty { color: var(--dim); padding: 20px 4px; }
+      .x { margin-left: 4px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Narrator notes</h1>
+      <label>State <select id="state"></select></label>
+      <label>Zoom <select id="zoom"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>6</option></select></label>
+      <label><input type="checkbox" id="grid" /> grid</label>
+      <label><input type="checkbox" id="pins" checked /> pins</label>
+      <span class="hint">click = pin · shift-drag = box · notes save automatically</span>
+      <span class="save" id="save"></span>
+    </header>
+    <div id="viewport"><div id="canvas"></div></div>
+    <aside>
+      <div class="filters">
+        <select id="filter"><option value="open">Open</option><option value="all">All</option><option value="done">Done</option></select>
+        <select id="filterState"><option value="">All states</option></select>
+      </div>
+      <div id="list"></div>
+    </aside>
+    <script type="module" src="/src/annotate/main.ts"></script>
+  </body>
+</html>

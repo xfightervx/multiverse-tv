@@ -1,0 +1,42 @@
+{
+ "source": "LibriVox public-domain storytelling (fairy tales, folklore, myths); slowest quarter of readers",
+ "n_recordings": 38,
+ "n_target": 9,
+ "median": {
+  "rate": 4.515189346650021,
+  "pauses_per_min": 14.228270955768638,
+  "pause_median": 0.47,
+  "pause_share": 0.15471547154715476,
+  "f0": 112.67605590820312,
+  "f0_sd": 2.96748948097229,
+  "loud_sd": 9.57791415400954
+ },
+ "spread": {
+  "rate": 0.41071915761865413,
+  "pauses_per_min": 3.719589258283864,
+  "pause_median": 0.11805682290703509,
+  "pause_share": 0.05725063764120167,
+  "f0": 26.227102263733578,
+  "f0_sd": 1.3528692052982596,
+  "loud_sd": 1.5129088857047228
+ },
+ "files": [
+  ".cache/voice/librivox/endymion_1903.poem_librivox/endymion_longfellow_bk_64kb.mp3",
+  ".cache/voice/librivox/folklore_legends_1806_librivox/folklore_01_tibbits_64kb.mp3",
+  ".cache/voice/librivox/fairy_tales_brazil_1912_librivox/fairytales_brazil_00_eells_64kb.mp3",
+  ".cache/voice/librivox/faery_tales_andersen_1706_librivox/faerytales_01_andersen_64kb.mp3",
+  ".cache/voice/librivox/lore_of_proserpine_1608_librivox/loreproserpine_00_hewlett_64kb.mp3",
+  ".cache/voice/librivox/fairy_tales_every_child_should_know_1202_librivox/fairytaleseverychildshouldknow_00_mabie_64kb.mp3",
+  ".cache/voice/librivox/faust2_1307_librivox/faust2_01_goethe_64kb.mp3",
+  ".cache/voice/librivox/johnsherman_1308_librivox/johnsherman_0_yeats_64kb.mp3",
+  ".cache/voice/librivox/mythsofnorthernlands_2407_librivox/mythsofnorthernlands_01_guerber_64kb.mp3"
+ ],
+ "weights": {
+  "rate": 2,
+  "pauses_per_min": 1,
+  "pause_median": 1,
+  "pause_share": 1,
+  "f0_sd": 2,
+  "loud_sd": 1
+ }
+}

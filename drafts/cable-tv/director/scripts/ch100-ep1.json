@@ -1,0 +1,66 @@
+{
+  "showTitle": "MULTIVERSE NEWS AT WHENEVER",
+  "episodeTitle": "Gravity Exposed",
+  "tickerText": "BREAKING: LOCAL MAN GROWS THIRD NOSTRIL, CLAIMS 'MORE AIR, MORE PROBLEMS' \u2022 PANTS INDUSTRY DEMANDS ANSWERS \u2022 WEATHER: CHANCE OF SOUP \u2022",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Good evening! I'm Dale Hornsby, and this is the news.",
+      "emotion": "neutral",
+      "action": "wave",
+      "cameraZoom": 1.0
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Scientists confirm gravity is not a force. It is tiny invisible hands, and they want your pants.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.15,
+      "propOverlay": "prop_gravity_hands",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Belt sales are up four thousand percent. We go live to Kevork, in the field.",
+      "emotion": "neutral",
+      "action": "present",
+      "cameraZoom": 1.0
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "Dale! The hands are everywhere! I tied my pants to a tree, and now the tree is gone!",
+      "emotion": "wide",
+      "action": "wave",
+      "cameraZoom": 1.2
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Kevork, are you safe?",
+      "emotion": "squint",
+      "action": "idle",
+      "cameraZoom": 1.1
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "No.",
+      "emotion": "derpy",
+      "action": "shrug",
+      "cameraZoom": 1.3,
+      "pauseAfter": 0.6
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Wonderful. Next: is your nose hiding a third nostril? Stay tuned.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.0,
+      "propOverlay": "prop_three_nostrils"
+    }
+  ]
+}

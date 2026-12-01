@@ -1,0 +1,50 @@
+{
+  "showTitle": "CELESTIAL SHOPPING NETWORK",
+  "episodeTitle": "THE GRAVITY PANTS INCIDENT",
+  "tickerText": "MOON CHEESE FUTURES UP 4% • LOCAL ENTITY SWALLOWED BY VOID • MORE AT 6",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Are you tired of your trousers staying firmly attached to your waist during high-velocity solar winds?",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "propOverlay": "prop_gravity_hands"
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "My ancestors perished when their slacks drifted into the sun.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Not anymore! Introducing the Mystery Box containing 47 pounds of pure negative leg-weight!",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.25,
+      "propOverlay": "prop_mystery_box"
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "xelthar_1",
+      "dialogue": "My left pants leg is currently orbiting Jupiter.",
+      "emotion": "squint",
+      "action": "wave",
+      "cameraZoom": 1
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "That is the sound of savings! Call in the next 4 minutes or your floorboards will legally become soup.",
+      "emotion": "angry",
+      "action": "point",
+      "cameraZoom": 1.35
+    }
+  ]
+}

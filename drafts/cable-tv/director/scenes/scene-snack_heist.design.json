@@ -1,0 +1,115 @@
+{
+ "title": "The Glip-Nut Gambol",
+ "logline": "A twitchy space cadet tries to pilfer a forbidden snack, only for a bored cosmic entity to manipulate gravity to turn the snack into a living, flying hazard.",
+ "set": {
+  "wall": "#3d3b48",
+  "trim": "#222026",
+  "light": "#ff5588",
+  "window": "porthole",
+  "view": "nebula",
+  "consoles": 2,
+  "pipes": true,
+  "door": "right"
+ },
+ "cast": [
+  {
+   "id": "cadet",
+   "name": "Zip",
+   "personality": "Constantly twitchy, sweating profusely, and driven by a desperate desire to finish his snack.",
+   "powers": false,
+   "palette": {
+    "skin": "#d2b48c",
+    "outfit": "#4a4e69",
+    "accent": "#ff8c00",
+    "hair": "#5d4037"
+   },
+   "head": {
+    "shape": "square",
+    "w": 0.9,
+    "h": 1.1
+   },
+   "eyes": {
+    "count": 2,
+    "size": 1.1,
+    "spacing": 1,
+    "pupil": "dot"
+   },
+   "brows": true,
+   "nose": "button",
+   "ears": "round",
+   "hair": "spiky",
+   "mouth": "toon_line",
+   "body": {
+    "shape": "pear",
+    "w": 0.8,
+    "h": 0.9
+   },
+   "limbs": {
+    "arm": 0.9,
+    "leg": 0.7,
+    "thick": 0.8
+   },
+   "legs": "legs",
+   "aura": "none",
+   "accessory": "backpack"
+  },
+  {
+   "id": "sol",
+   "name": "Sol",
+   "personality": "Deeply bored, ancient, and viewing the universe as a messy plaything for his amusement.",
+   "powers": true,
+   "palette": {
+    "skin": "#e0f7fa",
+    "outfit": "#9c27b0",
+    "accent": "#fff176",
+    "hair": "#ffffff"
+   },
+   "head": {
+    "shape": "blob",
+    "w": 1.2,
+    "h": 1.2
+   },
+   "eyes": {
+    "count": 1,
+    "size": 1.5,
+    "spacing": 0.7,
+    "pupil": "spiral"
+   },
+   "brows": false,
+   "nose": "none",
+   "ears": "none",
+   "hair": "tentacles",
+   "mouth": "iris",
+   "body": {
+    "shape": "robe",
+    "w": 1.1,
+    "h": 1.2
+   },
+   "limbs": {
+    "arm": 1.1,
+    "leg": 0.5,
+    "thick": 1
+   },
+   "legs": "float",
+   "aura": "glow",
+   "accessory": "halo"
+  }
+ ],
+ "props": [
+  {
+   "key": "snack_cube",
+   "description": "A vibrating, glowing square of space-snack.",
+   "size": "small"
+  },
+  {
+   "key": "control_dial",
+   "description": "A comically oversized, clicking dial that alters ship gravity.",
+   "size": "medium"
+  },
+  {
+   "key": "suction_arm",
+   "description": "A dangling, floppy mechanical arm meant for cleaning the console.",
+   "size": "large"
+  }
+ ]
+}

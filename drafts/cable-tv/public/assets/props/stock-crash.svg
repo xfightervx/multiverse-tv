@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#0d1b2a"/>
+  <g stroke="#1b263b" stroke-width="2"><path d="M40 80H380M40 160H380M40 240H380M40 320H380"/></g>
+  <polyline points="40,120 100,100 150,130 200,90 240,110 270,250 290,330 310,395" fill="none" stroke="#ff4d6d" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="290,390 330,390 310,420" fill="#ff4d6d"/>
+  <g fill="#ffd166"><polygon points="300,340 330,350 305,360"/><polygon points="270,370 255,395 285,385"/><polygon points="330,370 350,385 325,392"/></g>
+  <text x="200" y="50" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="32" fill="#fff">GARBLAX ▼ 9000%</text>
+</svg>

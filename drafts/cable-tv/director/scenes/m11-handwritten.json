@@ -1,0 +1,29 @@
+{
+  "base": "lab3-m02-one-shot",
+  "id": "lab3-m11-handwritten",
+  "title": "Snack to the Void",
+  "logline": "Blinky wants Nova's glowing donut. Nova, bored, blinks it away twice; on the third grab Blinky runs off with it — and Nova lazily opens the airlock.",
+  "beats": [
+    { "t": 0.2, "actor": "cadet", "do": "point", "target": "donut" },
+    { "t": 1.2, "actor": "cadet", "do": "sneak", "target": "donut" },
+    { "t": 1.4, "actor": "entity", "do": "emote", "emotion": "squint" },
+    { "t": 2.2, "actor": "entity", "do": "zap", "target": "donut" },
+    { "t": 2.4, "actor": "cadet", "do": "pickup", "target": "donut" },
+    { "t": 3.3, "actor": "cadet", "do": "react", "reaction": "shock" },
+    { "t": 4.2, "actor": "cadet", "do": "run", "target": "donut" },
+    { "t": 5.6, "actor": "cadet", "do": "pickup", "target": "donut" },
+    { "t": 6.3, "do": "camera", "shot": "zoom_in", "target": "cadet" },
+    { "t": 6.4, "actor": "cadet", "do": "react", "reaction": "cheer" },
+    { "t": 7.0, "actor": "entity", "do": "zap", "target": "donut" },
+    { "t": 8.4, "actor": "cadet", "do": "point", "target": "donut" },
+    { "t": 8.5, "actor": "cadet", "do": "emote", "emotion": "angry" },
+    { "t": 9.0, "actor": "cadet", "do": "run", "target": "donut" },
+    { "t": 10.3, "actor": "cadet", "do": "pickup", "target": "donut" },
+    { "t": 11.0, "actor": "cadet", "do": "run", "target": "door" },
+    { "t": 12.0, "actor": "cadet", "do": "react", "reaction": "cheer" },
+    { "t": 11.6, "actor": "entity", "do": "emote", "emotion": "derpy" },
+    { "t": 12.4, "actor": "entity", "do": "zap", "target": "cadet", "effect": "door_open" },
+    { "t": 13.9, "do": "camera", "shot": "zoom_in", "target": "entity" },
+    { "t": 14.0, "actor": "entity", "do": "react", "reaction": "shrug" }
+  ]
+}

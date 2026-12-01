@@ -1,0 +1,58 @@
+{
+  "showTitle": "MIDNIGHT LAWN CHAT",
+  "episodeTitle": "MOWING YESTERDAY",
+  "tickerText": "GRASS FUTURES UP FOUR PERCENT • TEMPORAL PERMITS NOW REQUIRED FOR DANDELIONS • LOCAL MAN TRAVELS BACK TO MOW YESTERDAY",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Gloria, your new landscaping technique involves traveling back to Tuesday to trim the blades before they sprout.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_1",
+      "dialogue": "That is correct, Chip. If you do not edge your lawn twelve hours before you plant the seed, the timeline fractures.",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": " Fascinating. And what happens if the paradox creates forty-seven duplicate lawnmowers?",
+      "emotion": "squint",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_1",
+      "dialogue": "You simply charge them rent and make them mulch the driveway.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1,
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Order yours today for nineteen-ninety-nine!",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.35
+    }
+  ]
+}

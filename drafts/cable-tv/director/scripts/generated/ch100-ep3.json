@@ -1,0 +1,49 @@
+{
+  "showTitle": "MULTIVERSE NEWS AT WHENEVER",
+  "episodeTitle": "Yesterday's Karaoke",
+  "tickerText": "LOCAL MAN SINGS 1994 POWER BALLAD FIVE YEARS BEFORE ITS INVENTION • TEMPORAL AUDITORIUMS FILLED TO 140 PERCENT CAPACITY",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Good evening. Police have arrested a local accountant for traveling back to Tuesday to steal the winning karaoke melody.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Let us go live to Kevork at the chronological scene of the crime.",
+      "emotion": "neutral",
+      "action": "wave",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.2
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "He hit a high C so sharp it punctured the space-time continuum and killed my uncle's pet rock.",
+      "emotion": "angry",
+      "action": "shrug",
+      "cameraZoom": 1.2,
+      "propOverlay": "prop_planet",
+      "pauseAfter": 0.8
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Tragic. Especially since the song was 'Wonderwall.' Back to you, eternity.",
+      "emotion": "derpy",
+      "action": "present",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    }
+  ]
+}

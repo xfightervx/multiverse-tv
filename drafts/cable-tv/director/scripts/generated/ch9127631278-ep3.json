@@ -1,0 +1,50 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Time for Chowder",
+  "tickerText": "DOW JONES DROPS SEVEN FLOORS • BREAKFAST COMMODITIES TRADED FOR LINT • ALARM CLOCK SOUP HARVEST SEASON BEGINS",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Tired of breakfast tasting like silence? Wake up your mouth with the Alarm Clock Soup!",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "ch9127631278_alarm_clock_soup",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Chip, I see the clock is partially submerged in a classic alphabet broth. Is this safe?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1.2,
+      "pauseAfter": 0.3
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Safe? It's psychic! Mention this product in chat, and it shrieks at exactly 4 AM.",
+      "emotion": "wide",
+      "action": "shrug",
+      "pauseAfter": 1
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "So our viewers are essentially subscribing to early morning verbal harassment from their own breakfast?",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.7
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Harassment is a strong word, Gloria. Let's call it an unsolicited nutritious alarm service.",
+      "emotion": "wide",
+      "action": "idle"
+    }
+  ]
+}

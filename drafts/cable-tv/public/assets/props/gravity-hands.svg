@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f8f4e3"/>
+  <g stroke="#c9c2a8" stroke-width="1"><path d="M0 50H400M0 100H400M0 150H400M0 200H400M0 250H400M0 300H400M0 350H400M50 0V400M100 0V400M150 0V400M200 0V400M250 0V400M300 0V400M350 0V400"/></g>
+  <path d="M150 90 L250 90 L262 250 L212 250 L200 150 L188 250 L138 250 Z" fill="#2a6fdb" stroke="#123" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="146" y="82" width="108" height="16" fill="#1d4f9e" stroke="#123" stroke-width="4"/>
+  <g fill="none" stroke="#e63946" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round">
+    <path d="M160 250 Q150 300 155 345"/><path d="M240 250 Q252 300 246 345"/>
+  </g>
+  <g fill="#fff" stroke="#123" stroke-width="3" opacity="0.9">
+    <path d="M140 340 q-6 22 10 30 q20 6 30 -8 l6 -28 q-2 -8 -10 -4 l-4 14 l0 -26 q-6 -6 -10 0 l0 22 l-4 -24 q-6 -6 -10 0 l2 26 l-6 -18 q-6 -4 -9 2 z"/>
+    <path d="M232 340 q-6 22 10 30 q20 6 30 -8 l6 -28 q-2 -8 -10 -4 l-4 14 l0 -26 q-6 -6 -10 0 l0 22 l-4 -24 q-6 -6 -10 0 l2 26 l-6 -18 q-6 -4 -9 2 z"/>
+  </g>
+  <text x="200" y="45" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="30" fill="#123">FIG. 1: GRAVITY</text>
+  <text x="300" y="300" font-family="Arial, sans-serif" font-style="italic" font-size="18" fill="#e63946">"hands"</text>
+</svg>

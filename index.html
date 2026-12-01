@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lip-Sync Lab</title>
+    <link rel="stylesheet" href="/src/lab/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>LIP-SYNC LAB <span>multiverse tv · engine test bench</span></h1>
+    </header>
+    <main>
+      <section class="stage">
+        <svg id="face" viewBox="0 0 400 400" aria-label="Character face"></svg>
+        <div id="readout" class="readout">rest</div>
+      </section>
+
+      <section class="controls">
+        <div class="group">
+          <h2>Mouth</h2>
+          <div id="styles" class="styles"></div>
+          <p id="rule" class="rule"></p>
+        </div>
+
+        <div class="group">
+          <h2>Audio</h2>
+          <div class="row">
+            <button id="rec" class="rec">● Record</button>
+            <button id="play" disabled>▶ Play</button>
+            <label class="toggle"><input type="checkbox" id="live" checked /> live mirror while recording</label>
+          </div>
+          <div class="row">
+            <span class="muted">Samples:</span>
+            <button data-sample="jfk" data-expected="29">JFK</button>
+            <button data-sample="harvard" data-expected="90">Harvard sentences</button>
+            <button data-sample="tts" data-expected="26">TTS</button>
+            <label class="file">Upload…<input type="file" id="upload" accept="audio/*" hidden /></label>
+          </div>
+          <div class="row">
+            <input id="text" type="text" value="Good evening! Tonight, scientists confirm that gravity is actually tiny invisible hands." />
+            <button id="say">Gwab it</button>
+          </div>
+        </div>
+
+        <div class="group">
+          <h2>Animation</h2>
+          <div class="row">
+            <label class="toggle"><input type="radio" name="mode" value="smooth" checked /> smooth</label>
+            <label class="toggle"><input type="radio" name="mode" value="snap" /> cartoon snap (12 fps visemes)</label>
+          </div>
+          <div class="row">
+            <label for="gain" class="muted">exaggeration</label>
+            <input id="gain" type="range" min="0.5" max="1.8" step="0.05" value="1.1" />
+          </div>
+        </div>
+
+        <div id="status" class="status">Pick a sample or hit Record.</div>
+      </section>
+
+      <section class="timeline">
+        <canvas id="timeline"></canvas>
+        <div class="legend" id="legend"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/lab/main.ts"></script>
+  </body>
+</html>

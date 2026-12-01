@@ -1,0 +1,51 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "The Infinite Spoon Recall",
+  "tickerText": "RECALL NOTICE: ETERNITY CANCELLED • GRAVITY TEMPORARILY SUSPENDED IN SECTOR 7 • ALL HANDS ON DECK, LITERALLY",
+  "timeline": [
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Chip, we have reports your flagship infinite spoon is eating yesterday. Your comment?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1.1
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "False. The spoon simply redistributes chronological assets for your convenience.",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "ch9127631278_infinite_spoon",
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Chip, my wrist is currently back in the womb. Explain that.",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1.3
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "That just means the spoon is working efficiently. Buy two more.",
+      "emotion": "wide",
+      "action": "point"
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "And there goes the rest of my adolescence. Lovely product.",
+      "emotion": "derpy",
+      "action": "idle",
+      "cameraZoom": 1.2
+    }
+  ]
+}

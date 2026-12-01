@@ -1,0 +1,47 @@
+{
+  "showTitle": "UP LATE WITH CHIP MEGADEAL",
+  "episodeTitle": "Mort's New Invention",
+  "tickerText": "GRAVITY REPORTED WEAKER IN EAST DUST BOWL • LOCAL MAYOR REPLACED BY SACK OF ONIONS • BUY OATMEAL FUTURES NOW • PANTS SURPLUS THREATENS STABILITY",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Folks, tonight we have Mort! Mort, you claim gravity is just invisible hands stealing trousers.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "propOverlay": "prop_gravity_hands"
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "Yes! Millions of tiny damp fingers pulling belts downward daily!",
+      "emotion": "derpy",
+      "action": "wave",
+      "cameraZoom": 1.15
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Astounding. And to fix this tragedy, you invented the Mystery Cinch?",
+      "emotion": "wide",
+      "action": "point",
+      "propOverlay": "prop_mystery_box"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "No, I just nail my pants directly into my femur.",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1.25,
+      "pauseAfter": 0.4
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "That makes eight nails per leg, folks! Order now!",
+      "emotion": "wide",
+      "action": "idle",
+      "cameraZoom": 1.3
+    }
+  ]
+}

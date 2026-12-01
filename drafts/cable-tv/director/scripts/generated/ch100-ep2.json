@@ -1,0 +1,55 @@
+{
+  "showTitle": "MULTIVERSE NEWS AT WHENEVER",
+  "episodeTitle": "The Third Cavity Crisis",
+  "tickerText": "THIRD NOSTRIL REPORTED IN 83 COUNTRIES • LOCAL MAN SNEEZES IN THREE-PART HARMONY • WALL STREET FLOOR DECLARED STRUCTURALLY COMPROMISED • CITIZENS ADVISED NOT TO INHALE TOO AMBITIOUSLY",
+  "timeline": [
+    {
+      "actorId": "dale_0",
+      "dialogue": "Breaking news: over four billion citizens woke up today sporting a brand-new third nostril.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.15,
+      "propOverlay": "prop_three_nostrils",
+      "pauseAfter": 0.3
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "We go live to Kevork at the Department of Smelling. Kevork, what are we inhaling?",
+      "emotion": "squint",
+      "action": "point",
+      "cameraZoom": 1.05
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "Glarp! Kweee chuk-chuk! The extra hole only detects low-yield municipal bonds!",
+      "emotion": "wide",
+      "action": "wave",
+      "cameraZoom": 1.2
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Terrifying. And how are the financial markets handling this olfactory development?",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1
+    },
+    {
+      "actorId": "kevork_1",
+      "dialogue": "Squaaark! Flunko blip! Wall Street completely collapsed straight through the bedrock!",
+      "emotion": "angry",
+      "action": "point",
+      "cameraZoom": 1.3,
+      "propOverlay": "prop_stock_crash"
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "dale_0",
+      "dialogue": "Good. It was getting drafty up there anyway. More at eleven.",
+      "emotion": "derpy",
+      "action": "idle",
+      "cameraZoom": 1.1
+    }
+  ]
+}

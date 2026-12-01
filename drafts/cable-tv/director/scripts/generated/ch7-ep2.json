@@ -1,0 +1,61 @@
+{
+  "showTitle": "UP LATE WITH CHIP MEGADEAL",
+  "episodeTitle": "The Mystery of the Third Nostril",
+  "tickerText": "LOCAL MAN BUYS 400 POUNDS OF GRAVY • STOCK MARKET PLUMMETS INTO SEWER • DO NOT LOOK AT THE MOON",
+  "timeline": [
+    {
+      "actorId": "chip_0",
+      "dialogue": "Welcome back! Tonight our guest invented a nose that smells sadness across state lines!",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.1,
+      "propOverlay": "prop_three_nostrils",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "It smells like bankruptcy and wet pigeons.",
+      "emotion": "derpy",
+      "action": "shrug",
+      "cameraZoom": 1,
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "That is the smell of pure entrepreneurial spirit, folks! Only fourteen ninety-nine!",
+      "emotion": "neutral",
+      "action": "present",
+      "cameraZoom": 1.2,
+      "propOverlay": "prop_mystery_box",
+      "pauseAfter": 0.3
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "mort_1",
+      "dialogue": "Also it summoned four hundred angry badgers to my kitchen.",
+      "emotion": "wide",
+      "action": "wave",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.7
+    },
+    {
+      "actorId": "chip_0",
+      "dialogue": "Act now and we will double the badgers absolutely free!",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.35,
+      "pauseAfter": 0.2
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Sandwich Crisis",
+  "tickerText": "SANDWICH GLOVE SHORTAGE THREATENS LUNCHTIME STABILITY • BLUE CUBES NOW LEGAL TENDER IN THREE STATES • SOUP SALES SOAR",
+  "timeline": [
+    {
+      "actorId": "gloria_0",
+      "dialogue": "We are reporting live on the nationwide sandwich glove shortage. Chip, what now?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "I am entirely out of mittens. Eat your alarm clock soup with this blue cube instead.",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "ch9127631278_sandwich_glove",
+      "pauseAfter": 0.8
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Wait. The clock just merged with the cube. It is looking at me.",
+      "emotion": "wide",
+      "action": "point",
+      "propOverlay": "ch9127631278_blue_cube",
+      "pauseAfter": 1.2
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Does the rock have a name, or should we file for bankruptcy immediately?",
+      "emotion": "neutral",
+      "action": "shrug",
+      "cameraZoom": 1.15
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "It demands only limestone. The stock prices are falling. Sell everything.",
+      "emotion": "squint",
+      "action": "idle",
+      "propOverlay": "ch9127631278_alarm_clock_soup"
+    },
+    {
+      "beat": 0.4
+    }
+  ]
+}

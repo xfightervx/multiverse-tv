@@ -1,0 +1,46 @@
+{
+ "base": "sb2-m12-storyboard-macro",
+ "id": "sb2-m12-storyboard-macro",
+ "title": "Cosmic Snack Squeeze",
+ "logline": "A jittery cadet attempts to steal a glowing space-donut from a bored cosmic entity, only to suffer humiliating escalations as his prize gets harder to snatch.",
+ "beats": [],
+ "storyboard": {
+  "title": "Cosmic Snack Squeeze",
+  "logline": "A jittery cadet attempts to steal a glowing space-donut from a bored cosmic entity, only to suffer humiliating escalations as his prize gets harder to snatch.",
+  "hero": "cadet",
+  "rival": "being",
+  "prop": "space_donut",
+  "want": "The glowing space-donut is the only thing that can satisfy his sudden, massive craving.",
+  "opening": {
+   "hero": "sneak_in",
+   "rival": "guarding"
+  },
+  "attempts": [
+   {
+    "plan": "sneak_grab",
+    "counter": "snatch_back",
+    "reaction": "shrug"
+   },
+   {
+    "plan": "run_grab",
+    "counter": "zap_hero",
+    "reaction": "shock"
+   },
+   {
+    "plan": "press_console",
+    "counter": "press_console",
+    "reaction": "faint",
+    "effect": "gravity_off"
+   }
+  ],
+  "tussle": {
+   "winner": "hero",
+   "loserReaction": "faint"
+  },
+  "button": {
+   "who": "hero",
+   "beat": "winner_trips"
+  }
+ },
+ "method": "m12 storyboard-macro: LLM fills a fixed comedy structure (want, 3 escalating attempts, tussle, button); code expands it to timed beats"
+}

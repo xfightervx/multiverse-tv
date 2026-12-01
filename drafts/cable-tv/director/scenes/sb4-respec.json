@@ -1,0 +1,69 @@
+{
+ "base": "sb4-m12-storyboard-macro",
+ "id": "sb4-m12-storyboard-macro",
+ "title": "The Infinite Snack Snatch",
+ "logline": "Fiz attempts to grab a neon-pink donut from Zorp, who escalates from basic obstruction to reality-bending mockery, ending with Fiz's total nervous collapse.",
+ "beats": [],
+ "storyboard": {
+  "title": "The Infinite Snack Snatch",
+  "logline": "Fiz attempts to grab a neon-pink donut from Zorp, who escalates from basic obstruction to reality-bending mockery, ending with Fiz's total nervous collapse.",
+  "hero": "fiz",
+  "rival": "zorp",
+  "prop": "floating_pastry",
+  "want": "That donut is my only reason for living.",
+  "opening": {
+   "hero": "walk_in",
+   "rival": "guarding"
+  },
+  "attempts": [
+   {
+    "plan": "sneak_grab",
+    "counter": "zap_prop",
+    "reaction": "shrug"
+   },
+   {
+    "plan": "distract_point",
+    "counter": "zap_hero",
+    "reaction": "recoil"
+   },
+   {
+    "plan": "press_console",
+    "counter": "hero_trips",
+    "reaction": "faint",
+    "effect": "gravity_off"
+   }
+  ],
+  "tussle": {
+   "winner": "rival",
+   "loserReaction": "faint"
+  },
+  "button": {
+   "who": "rival",
+   "beat": "reversal"
+  },
+  "lines": {
+   "want": "I need that glaze to mask my sadness.",
+   "attempts": [
+    {
+     "plan": "Sneaking up. The donut won't hear me.",
+     "counter": "Teleporting costs fewer calories than standing.",
+     "reaction": "Excellent stealth. The floor loves me."
+    },
+    {
+     "plan": "Look, an IRS audit behind you!",
+     "counter": "The government never accepts maple bars, idiot.",
+     "reaction": "My eyebrows have left my face."
+    },
+    {
+     "plan": "Disabling gravity makes theft effortless.",
+     "counter": "Gravity is optional. Gravity is for squares.",
+     "reaction": "I have peaked at floating failure."
+    }
+   ],
+   "tussle": "Possession is nine-tenths of delicious.",
+   "button": "Turns out, sadness is calorie-free."
+  }
+ },
+ "method": "m12 storyboard-macro: LLM fills a fixed comedy structure (want, 3 escalating attempts, tussle, button); code expands it to timed beats",
+ "targetSeconds": 28
+}

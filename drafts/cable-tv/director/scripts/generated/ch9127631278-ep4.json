@@ -1,0 +1,52 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "The Spoon Paradox",
+  "tickerText": "MARKET COLLAPSE IMMINENT DUE TO SOUP OVERFLOW • BREAD INDUSTRY IN SHAMBLES • LOCAL SQUID APPOINTED MAYOR",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Are your bowls lacking depth? Introducing the Infinite Spoon, the only utensil that generates soup indefinitely.",
+      "emotion": "wide",
+      "action": "present",
+      "cameraZoom": 1.1,
+      "propOverlay": "ch9127631278_infinite_spoon"
+    },
+    {
+      "beat": 0.8
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "Does it have a shut-off valve? My last living room was ruined by infinite clam chowder.",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1,
+      "pauseAfter": 0.5
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "No shut-off, just a slight acceleration. Eat faster, Gloria. You have seven minutes before ankle depth.",
+      "emotion": "wide",
+      "action": "point",
+      "cameraZoom": 1.25,
+      "pauseAfter": 0.4
+    },
+    {
+      "beat": 0.6
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "I am struggling. The croutons are becoming aggressive. They are actively resisting my digestion.",
+      "emotion": "squint",
+      "action": "shrug",
+      "cameraZoom": 1.1,
+      "pauseAfter": 0.9
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Should have purchased the tactical ladle add-on. Good luck swimming in vegetable medley, Gloria.",
+      "emotion": "derpy",
+      "action": "wave",
+      "cameraZoom": 1.35
+    }
+  ]
+}

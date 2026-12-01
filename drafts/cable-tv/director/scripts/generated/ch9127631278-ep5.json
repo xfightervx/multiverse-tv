@@ -1,0 +1,47 @@
+{
+  "showTitle": "TOTAL ASSET LIQUIDATION",
+  "episodeTitle": "Delivery from Nowhere",
+  "tickerText": "MARKET CRASH IMMINENT • BLUE CUBE PRICES PLUMMET • MYSTERY ENVELOPES NOW ACCEPTING COINS • STUDIO WALLS PULSATING AT 440HZ",
+  "timeline": [
+    {
+      "actorId": "chip_1",
+      "dialogue": "Folks, are you tired of not knowing exactly where things are located? I present the cosmic reveal.",
+      "emotion": "wide",
+      "action": "present",
+      "propOverlay": "ch9127631278_mystery_envelope",
+      "pauseAfter": 0.5
+    },
+    {
+      "beat": 0.5
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "That envelope is shrieking, Chip. Is it sentient or just angry?",
+      "emotion": "neutral",
+      "action": "idle",
+      "cameraZoom": 1.1
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "It contains the treasure map to our next product! Behold, the coordinates are etched in starlight.",
+      "emotion": "wide",
+      "action": "present",
+      "pauseAfter": 0.8
+    },
+    {
+      "beat": 1
+    },
+    {
+      "actorId": "gloria_0",
+      "dialogue": "This map shows the exact square inch of the floor we are currently standing on.",
+      "emotion": "squint",
+      "action": "point"
+    },
+    {
+      "actorId": "chip_1",
+      "dialogue": "Exactly! If you want the product, you must dig precisely here with a sharpened spatula.",
+      "emotion": "wide",
+      "action": "shrug"
+    }
+  ]
+}

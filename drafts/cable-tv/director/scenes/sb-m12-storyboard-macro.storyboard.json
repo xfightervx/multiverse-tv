@@ -1,0 +1,38 @@
+{
+  "title": "Cosmic Crumb Chaos",
+  "logline": "A hungry cadet attempts to steal a cosmic muffin from a bored interdimensional being, escalating from sneak attacks to total disaster.",
+  "hero": "cadet",
+  "rival": "being",
+  "prop": "galactic_muffin",
+  "want": "The cadet needs the last muffin to survive their shift.",
+  "opening": {
+    "hero": "sneak_in",
+    "rival": "guarding"
+  },
+  "attempts": [
+    {
+      "plan": "sneak_grab",
+      "counter": "zap_prop",
+      "reaction": "shrug"
+    },
+    {
+      "plan": "distract_point",
+      "counter": "teleport_grab",
+      "reaction": "shock"
+    },
+    {
+      "plan": "press_console",
+      "counter": "press_console",
+      "reaction": "cower",
+      "effect": "gravity_off"
+    }
+  ],
+  "tussle": {
+    "winner": "rival",
+    "loserReaction": "faint"
+  },
+  "button": {
+    "who": "rival",
+    "beat": "airlock"
+  }
+}
