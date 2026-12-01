@@ -18,5 +18,6 @@
   "dependencies": {
     "@google/genai": "^3.6.1"
   },
-  "description": "An animated bedtime-story narrator: hand-drawn SVG key art animated as a cutout rig, driven by speech."
+  "description": "An animated bedtime-story narrator: hand-drawn SVG key art animated as a cutout rig, driven by speech.",
+  "license": "SEE LICENSE IN LICENSE and LICENSE-CHARACTER.md"
 }

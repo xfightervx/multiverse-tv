@@ -1,5 +1,8 @@
 # NOTICE — third-party data and credits
 
+Multiverse TV — Copyright 2026 souhail louzi. Code and trained models: Apache License 2.0 (`LICENSE`). The Night Keeper
+character, voice and stories are all rights reserved (`LICENSE-CHARACTER.md`).
+
 Multiverse TV's speech-to-gesture motion data comes only from sources licensed for commercial use:
 CC0, public domain (including US federal works), CC BY 4.0 or CC BY 3.0. Non-commercial (NC) and no-derivatives (ND) material is
 never used. See "Commercial Speech-to-Gesture Data & Licensing Rules" in `CLAUDE.md`; provenance for every source is logged in

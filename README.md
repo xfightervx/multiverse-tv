@@ -133,7 +133,7 @@ docs/images/         README images
 - **Source media is not redistributed.** NASA, Commons and LibriVox downloads stay in the git-ignored `.cache/`; `install.sh --with-mocap` fetches them again.
 - **The narrator, room and voice are original.** Reference characters were used only to measure proportions and never copied, and they are not in this repo.
 - **Tools:** MediaPipe (Apache-2.0), Qwen3-TTS (Apache-2.0), faster-whisper (MIT).
-- **License for this code and art:** not chosen yet. Until a `LICENSE` file is added, all rights are reserved.
+- **License:** see [License](#license) below.
 
 ## Roadmap
 
@@ -149,6 +149,11 @@ docs/images/         README images
 ## History
 
 The project started as **Multiverse TV**, an absurd AI-generated "cable channel" where Twitch chat picked channel numbers. That code (scene engine, bone rig, storyboard writer, clip player) is archived in [`drafts/cable-tv/`](drafts/cable-tv/). The pivot to a calm sleep-story narrator, and how the narrator's look was iterated, is recorded in [`CLAUDE.md`](CLAUDE.md).
+
+## License
+
+- **Code and trained models:** [Apache License 2.0](LICENSE). Use, modify and build on the rig, the lip-sync, the skeleton, the tooling and the models, including commercially. Keep the `NOTICE.md` file and its credits.
+- **The Night Keeper character, his voice and stories:** all rights reserved, see [LICENSE-CHARACTER.md](LICENSE-CHARACTER.md). This covers the narrator artwork in `src/narrator/keyart/` and its renders, `director/narrator/voice/`, `director/narrator/stories/` and the name. You can run and study them here, but not reuse them in your own work without permission. To build on the engine, bring your own character.
 
 ## Contributing
 
